@@ -1,7 +1,7 @@
 # Imagen de mc2-server: el JAR en modo servidor headless (protocolo v1 en 7777/TCP, /health y /metrics en 8080).
 # Construcción desde la raíz del repositorio: docker build -f Minecraft2/Dockerfile Minecraft2
 # Bases fijadas por versión y resumen (digest); Dependabot propone las actualizaciones.
-FROM maven:3.9.16-eclipse-temurin-17-noble@sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584 AS build
+FROM maven:3.10.2-eclipse-temurin-25-noble@sha256:db9554e1ea4a75d085d4bd2b66ea3d637cdf71c964823a1302d18b21bd60a558 AS build
 WORKDIR /build
 
 COPY pom.xml .
